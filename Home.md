@@ -61,30 +61,63 @@ Welcome to the navada_robotics wiki!
 
   ## 🏗️ Architecture Overview
 
+   NAVADA Robotics Application
+  📁 Frontend (Next.js 14 App Router)
+    📄 Public Pages (Landing, About, Solutions)
+    🔐 Authentication (NextAuth.js)
+    📚 Learning Platform (Courses, Progress)
+    🤖 Agent Lee (AI Assistant)
+    ⚙️ Admin Dashboard (Course Management)
+
+  📁 Backend APIs
+    🧠 AI/Agent Services
+    📖 Learning Management
+    💳 Payment Processing
+    👤 User Management
+    📊 Analytics
+
+  📁 Database (PostgreSQL + Prisma)
+    👥 User Data
+    📚 Course Content
+    💬 Chat Sessions
+    💰 Payment Records
+    📈 Analytics
+
+  📁 External Integrations
+    🔗 OpenAI API
+    🔗 Anthropic Claude
+    🔗 Stripe
+    🔗 MCP Servers
+
+  Or this simpler indented format:
+
   NAVADA Robotics Application
-  ├── Frontend (Next.js 14 App Router)
-  │   ├── Public Pages (Landing, About, Solutions)
-  │   ├── Authentication (NextAuth.js)
-  │   ├── Learning Platform (Courses, Progress)
-  │   ├── Agent Lee (AI Assistant)
-  │   └── Admin Dashboard (Course Management)
-  ├── Backend APIs
-  │   ├── AI/Agent Services
-  │   ├── Learning Management
-  │   ├── Payment Processing
-  │   ├── User Management
-  │   └── Analytics
-  ├── Database (PostgreSQL + Prisma)
-  │   ├── User Data
-  │   ├── Course Content
-  │   ├── Chat Sessions
-  │   ├── Payment Records
-  │   └── Analytics
-  └── External Integrations
-      ├── OpenAI API
-      ├── Anthropic Claude
-      ├── Stripe
-      └── MCP Servers
+    Frontend (Next.js 14 App Router)
+      - Public Pages (Landing, About, Solutions)
+      - Authentication (NextAuth.js)
+      - Learning Platform (Courses, Progress)
+      - Agent Lee (AI Assistant)
+      - Admin Dashboard (Course Management)
+
+    Backend APIs
+      - AI/Agent Services
+      - Learning Management
+      - Payment Processing
+      - User Management
+      - Analytics
+
+    Database (PostgreSQL + Prisma)
+      - User Data
+      - Course Content
+      - Chat Sessions
+      - Payment Records
+      - Analytics
+
+    External Integrations
+      - OpenAI API
+      - Anthropic Claude
+      - Stripe
+      - MCP Servers
 
   ## 🎯 Key Components
 
